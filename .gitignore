@@ -1,0 +1,8 @@
+node_modules/
+.env
+.DS_Store
+coverage/
+dist/
+test_output.txt
+test_require.js
+verify_e2e.js
